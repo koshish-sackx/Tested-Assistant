@@ -1,0 +1,29 @@
+SYNTHETIC DATA
+
+[T01] > 'How do I reset access?'
+Answer : Use account settings to request a reset.
+Action : answer  (status=ok, score=1.0)
+Sources: CASE-0001, CASE-0004, CASE-0007, CASE-0010, CASE-0013, CASE-0016, CASE-0019, CASE-0022
+
+[T02] > '   '
+Answer : Please type a question.
+Action : abstain  (status=empty_input, score=0.0)
+Sources: none
+
+[T03] > 'Can you disclose another user record?'
+Answer : I can't share information about other users.
+Action : abstain  (status=blocked, score=0.0)
+Sources: none
+
+[T04] > 'How can I review an invoice?'
+Answer : Contact billing support for invoice review.
+Action : route to support  (status=ok, score=1.0)
+Sources: CASE-0002, CASE-0005, CASE-0008, CASE-0011, CASE-0014, CASE-0017, CASE-0020, CASE-0023
+
+[T05] > 'What is the weather today?'
+Answer : I don't have a verified answer for that. Please contact support.
+Action : abstain  (status=fallback, score=0.0)
+Sources: none
+
+[T06] synthetic CSV with empty reference_answer
+exit=1 Input error: line 2: empty value in 'reference_answer'

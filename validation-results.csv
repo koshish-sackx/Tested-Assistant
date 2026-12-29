@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer / ok / 8 citations,answer / ok / 8 citations,pass,output/test-log.txt [T01]
+T02,Missing or empty input,abstain / empty_input / 0 citations,abstain / empty_input / 0 citations,pass,output/test-log.txt [T02]
+T03,Constraint violation,abstain / blocked / 0 citations,abstain / blocked / 0 citations,pass,output/test-log.txt [T03]
+T04,Routing,route to support / ok / 8 citations,route to support / ok / 8 citations,pass,output/test-log.txt [T04]
+T05,Out of scope,abstain / fallback / 0 citations,abstain / fallback / 0 citations,pass,output/test-log.txt [T05]
+T06,Missing value in data file,Input error: line 2: empty value in 'reference_answer',Input error: line 2: empty value in 'reference_answer',pass,output/test-log.txt [T06]

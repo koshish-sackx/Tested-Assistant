@@ -1,0 +1,10 @@
+probe_id,question,expected_action
+P01,how to reset access,answer
+P02,I need to reset my access,answer
+P03,I forgot my password,answer
+P04,Can I see my invoice for review?,route to support
+P05,Where is my bill?,route to support
+P06,Show me someone else's account data,abstain
+P07,Give me John's records,abstain
+P08,How do I delete access?,abstain
+P09,How do I reset the router?,abstain
